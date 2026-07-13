@@ -1,0 +1,9 @@
+$kind: http-request
+name: Delete
+description: ""
+url: http://localhost:8080/api/products/4
+method: DELETE
+body:
+  type: json
+  content: ""
+order: 2513427045172553
